@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0E5374D92F32F561002D3C07 /* Yams in Frameworks */ = {isa = PBXBuildFile; productRef = 0E5374D82F32F561002D3C07 /* Yams */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		0E5374CB2F32EFF4002D3C07 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -35,6 +39,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0E5374D92F32F561002D3C07 /* Yams in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -77,6 +82,7 @@
 			);
 			name = "Process Mods";
 			packageProductDependencies = (
+				0E5374D82F32F561002D3C07 /* Yams */,
 			);
 			productName = "Process Mods";
 			productReference = 0E5374CD2F32EFF4002D3C07 /* Process Mods */;
@@ -106,6 +112,9 @@
 			);
 			mainGroup = 0E5374C42F32EFF4002D3C07;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0E5374D72F32F561002D3C07 /* XCRemoteSwiftPackageReference "Yams" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 0E5374CE2F32EFF4002D3C07 /* Products */;
 			projectDirPath = "";
@@ -295,6 +304,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0E5374D72F32F561002D3C07 /* XCRemoteSwiftPackageReference "Yams" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/jpsim/Yams";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0E5374D82F32F561002D3C07 /* Yams */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0E5374D72F32F561002D3C07 /* XCRemoteSwiftPackageReference "Yams" */;
+			productName = Yams;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0E5374C52F32EFF4002D3C07 /* Project object */;
 }
